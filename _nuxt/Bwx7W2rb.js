@@ -1,0 +1,1 @@
+import{_ as s}from"./DlAUqK2U.js";import{A as o,B as t,C as a,Z as r}from"./BBKfaIqF.js";const c={},n={class:"min-h-screen bg-background text-foreground"},_={class:"mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8"};function d(e,l){return o(),t("div",n,[a("main",_,[r(e.$slots,"default")])])}const i=s(c,[["render",d]]);export{i as default};
